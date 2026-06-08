@@ -1,0 +1,6 @@
+{
+  "name": "PDF Table Extractor to Excel",
+  "description": "Extracts rows and columns from tables inside PDF files and converts them directly to Excel sheets, maintaining precise formatting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
